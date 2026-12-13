@@ -23,8 +23,6 @@ Todo esto con el objetivo de proveer a la empresa la implementación digital de 
 
 ├── model/ # Clases de dominio: Registrable(interface), Registro, Guía, Vehículo y ExcursionCultural.
 
-
-
 ⚙️ Instrucciones:
 
 1. Creamos 3 paquetes en el Source:
@@ -35,4 +33,10 @@ Todo esto con el objetivo de proveer a la empresa la implementación digital de 
 
 5. En la clase GestorRegistro tenemos las listas y el "instance of" solicitado. 
 
-6. Y por ultimo, en la clase Main ejecutamos el proyecto mediante la intefaz visual simple JOptionPane.
+6. Por otro parte, en la clase Main ejecutamos el proyecto mediante la intefaz visual simple JOptionPane.
+
+7. Al darle ejecutar, nos aparece en pantalla, un cuadro donde ingresaremos de manera consecutiva: 1. El nombre y la especialidad del Guia turistico. 2. El modelo y la capacidad de pasajeros del vehiculo . 3. El lugar turistico.
+
+8. Sin embargo, al no ingresar los datos o datos erroneos(especialmente en los apartados para el vehiculo) el programa nos arrojara mensajes de "Error".
+
+9. Y para finalizar, después de haber ingresados los datos, podremos ver el resultado final en un "Resumen" dado por el programa.
