@@ -33,7 +33,7 @@ Todo esto con el objetivo de proveer a la empresa la implementación digital de 
 
 5. En la clase GestorRegistro tenemos las listas y el "instance of" solicitado. 
 
-6. Por otro parte, en la clase Main ejecutamos el proyecto mediante la intefaz visual simple JOptionPane.
+6. Por otro parte, en la clase Main ejecutamos el proyecto mediante la interfaz visual simple JOptionPane.
 
 7. Al darle ejecutar, nos aparece en pantalla, un cuadro donde ingresaremos de manera consecutiva: 1. El nombre y la especialidad del Guia turistico. 2. El modelo y la capacidad de pasajeros del vehiculo . 3. El lugar turistico.
 
