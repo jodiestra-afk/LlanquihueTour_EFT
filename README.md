@@ -37,6 +37,6 @@ Todo esto con el objetivo de proveer a la empresa la implementación digital de 
 
 7. Al darle ejecutar, nos aparece en pantalla, un cuadro donde ingresaremos de manera consecutiva: 1. El nombre y la especialidad del Guia turistico. 2. El modelo y la capacidad de pasajeros del vehiculo . 3. El lugar turistico.
 
-8. Sin embargo, al no ingresar los datos o datos erroneos(especialmente en los apartados para el vehiculo) el programa nos arrojara mensajes de "Error".
+8. Sin embargo, al no ingresar los datos o datos erróneos(especialmente en los apartados para el vehiculo) el programa nos arrojara mensajes de "Error" y no permitirá que avancemos con los demas items.
 
 9. Y para finalizar, después de haber ingresados los datos, podremos ver el resultado final en un "Resumen" dado por el programa.
