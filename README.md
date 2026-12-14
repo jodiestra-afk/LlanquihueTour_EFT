@@ -10,7 +10,7 @@ Sede: Campus Online
 
 📘 Descripción general del sistema:
 
-En el programa Llanquihue Tour de esta semana, creamos 3 paquetes (ui, data y model). Cada uno con sus respectivas clases, En el paquete ui esta la clase principal: "Main", en ella es donde ejecutaremos mediante una interfaz visual simple. En el paquete data esta la clase que se encarga del trabajo pesado: "GestorRegistro". Y por finalizar esta el paquete model, en ella estan las clases: ExcursionCultural, Guia, Registro, Vehiculo y la interface Registrable.
+En el programa Llanquihue Tour de esta semana, creamos 3 paquetes (ui, data y model). Cada uno con sus respectivas clases. En el paquete ui esta la clase principal: "Main", en ella es donde ejecutaremos mediante una interfaz visual simple. En el paquete data esta la clase que se encarga del trabajo pesado: "GestorRegistro". Y por finalizar esta el paquete model, en ella estan las clases: ExcursionCultural, Guia, Registro, Vehiculo y la interface Registrable.
 Todo esto con el objetivo de proveer a la empresa la implementación digital de sus distintos servicios.
 
 🧱 Estructura general del proyecto:
