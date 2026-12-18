@@ -1,0 +1,8 @@
+Natalia Vargas;Senderismo Acuatico;Hyundai Staria;12;Desierto de Atacama
+Maribel Arroyo;Baja Montania;Jac Refine;20;Nevado Ojos del Salado
+Ana Arroyo;Alta Montania;Ford Transit;20;Cerro Blanco
+Eduardo Gonzales;Buceo Aereo;Mercedes Vito;10; Paseo Ahumada
+Marcos Diestra;Montania Seguras;Peugeot Traveller;20;Nevados de Chillan
+Jorge Fernandez;Montania Llanas;Volkswagen Trasporter;20;Cerro Manquehue
+Hernan Perez;Senderismo Aereo;Hyundai H1;12;San Carlos de Apoquindo
+Jessica Segovia;Buceo Terrestre;Mercedes Sprinter;10;Paseo los Dominicos
